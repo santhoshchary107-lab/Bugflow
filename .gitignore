@@ -1,0 +1,39 @@
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.sqlite3
+backend/.vendor/
+.pip-temp/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editors and local configuration
+.vscode/
+*.local
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+tmp/
+node_modules/
+
+# Logs and temporary files
+*.log
+tmp/
+node_modules/
+
+# Local backup archives
+*.zip
+
+# Local uploaded media
+backend/media/
+
+# Local uploaded media
+backend/media/
